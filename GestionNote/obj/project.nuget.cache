@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "Z528Dlc6VKw=",
+  "success": true,
+  "projectFilePath": "D:\\Cours\\C#.net\\GestionNote\\gestionnote\\GestionNote.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\nyadz\\.nuget\\packages\\microsoft.extensions.dependencyinjection\\8.0.0\\microsoft.extensions.dependencyinjection.8.0.0.nupkg.sha512",
+    "C:\\Users\\nyadz\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.0\\microsoft.extensions.dependencyinjection.abstractions.8.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
